@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/krysh-bit/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/krysh-bit/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/krysh-bit/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1920-build-array-from-permutation](https://github.com/krysh-bit/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/krysh-bit/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Matrix
 |  |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/krysh-bit/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0415-add-strings](https://github.com/krysh-bit/leetcode-solutions/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/krysh-bit/leetcode-solutions/tree/master/0867-transpose-matrix) |
+| [1920-build-array-from-permutation](https://github.com/krysh-bit/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 ## Hash Table
 |  |
 | ------- |
