@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/krysh-bit/leetcode-solutions/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/krysh-bit/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/krysh-bit/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [0709-to-lower-case](https://github.com/krysh-bit/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/krysh-bit/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/krysh-bit/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1859-sorting-the-sentence](https://github.com/krysh-bit/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
